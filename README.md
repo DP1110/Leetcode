@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3934-smallest-unique-subarray](https://github.com/DP1110/Leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/DP1110/Leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/DP1110/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/DP1110/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
@@ -493,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/DP1110/Leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2256-minimum-average-difference](https://github.com/DP1110/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/DP1110/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/DP1110/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Breadth-First Search
 |  |
 | ------- |
